@@ -1,0 +1,172 @@
+---
+# try also 'default' to start simple
+theme: seriph
+# random image from a curated Unsplash collection by Anthony
+# like them? see https://unsplash.com/collections/94734566/slidev
+background: data:image/jpeg;base64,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
+# some information about your slides (markdown enabled)
+title: Cyberterrorismo
+info: |
+  ## Slidev Starter Template
+  Presentation slides for developers.
+
+  Learn more at [Sli.dev](https://sli.dev)
+# apply UnoCSS classes to the current slide
+class: text-center
+# https://sli.dev/features/drawing
+drawings:
+  persist: false
+# slide transition: https://sli.dev/guide/animations.html#slide-transitions
+transition: slide-left
+# enable MDC Syntax: https://sli.dev/features/mdc
+mdc: true
+# duration of the presentation
+duration: 35min
+---
+
+# Cyberterrorismo
+
+<div @click="$slidev.nav.next" class="mt-12 py-1" hover:bg="white op-10">
+  introducción <carbon:arrow-right />
+</div>
+
+<div class="abs-br m-6 text-xl">
+  <button @click="$slidev.nav.openInEditor()" title="Open in Editor" class="slidev-icon-btn">
+    <carbon:edit />
+  </button>
+  <a href="https://github.com/slidevjs/slidev" target="_blank" class="slidev-icon-btn">
+    <carbon:logo-github />
+  </a>
+</div>
+
+<!--
+The last comment block of each slide will be treated as slide notes. It will be visible and editable in Presenter Mode along with the slide. [Read more in the docs](https://sli.dev/guide/syntax.html#notes)
+-->
+
+---
+transition: fade-out
+---
+
+# que es eso?
+
+El cyberterrorismo es 
+
+- 📝 El ciberterrorismo o terrorismo electrónico es el uso de medios de tecnologías de información, comunicación, informática, electrónica o similar con el propósito de generar terror o miedo generalizado en un grupo, población, clase dirigente o gobierno, causando con ello una violación a la libre voluntad de las personas.
+
+- 🎨 **Peligro** - El grave peligro que representa para internet el también conocido como Ciber-Terrorismo es desconocido para la mayoría de los internautas, ya que la red brinda muchas herramientas, las cuales son utilizadas por las organizaciones terroristas para crear una campaña de inseguridad a gran escala.
+- 🎨 **consiste** - El terrorismo informático o Ciber-Terrorismo consiste en utilizar las Tecnologías de la Información de manera maliciosa, aprovechando el alcance de las mismas en cuanto a la difusión masiva de información.
+<br>
+<div @click="$slidev.nav.next" class="mt-12 py-2" hover:bg="white op-10">
+  CATEGORIAS <carbon:arrow-right />
+</div>
+<br>
+
+
+<!--
+You can have `style` tag in markdown to override the style for the current page.
+Learn more: https://sli.dev/features/slide-scope-style
+-->
+
+<style>
+h1 {
+  background-color: #b6572bff;
+  background-image: linear-gradient(45deg, #d45e4eff 10%, #4a8c14ff 20%);
+  background-size: 100%;
+  -webkit-background-clip: text;
+  -moz-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -moz-text-fill-color: transparent;
+}
+</style>
+
+<!--
+Here is another comment.
+-->
+
+---
+transition: slide-up
+level: 2
+---
+
+# PRINCIPALES CATEGORIAS
+
+- 🎨 **Simple y no estructurado** -La capacidad de utilizar herramientas diseñadas por diversas personas para realizar ataques informáticos sencillos contra ciertos sistemas 
+- 🎨 **Ciberterrorismo de estructura avanzada** -La capacidad para llevar a cabo ciberataques más complejos contra diversos sistemas o redes, así como la habilidad para diseñar o modificar ciberarmas sencillas, se define como ciberterrorismo de estructura avanzada. 
+- 🎨 **Ataques complejos y coordinados** -La capacidad de lanzar ataques coordinados contra sistemas de protección tanto consolidados como diversos, que pueden causar daños importantes, se define como "ataques terroristas complejos y coordinados". Los terroristas son capaces de desarrollar ciberarmas avanzadas. 
+/>
+<div @click="$slidev.nav.next" class="mt-12 py-3" hover:bg="white op-10">
+  PELIGROS <carbon:arrow-right />
+</div>
+
+
+---
+layout: two-cols
+layoutClass: gap-16
+---
+
+# PELIGROS
+
+Algunos `peligros`son:
+
+El cibercrimen no solo perjudica a las empresas; las personas también pueden sufrir graves consecuencias, como el robo de identidad, pérdidas financieras y la erosión de la confianza .
+<div @click="$slidev.nav.next" class="mt-12 py-4" hover:bg="white op-10">
+  CASO DE LA VIDA REAL<carbon:arrow-right />
+</div>
+
+
+---
+layout: image-right
+image: https://cover.sli.dev
+---
+
+# Qué hacer si te han hackeado
+
+
+- Actualiza tus dispositivos
+- Contacta con tu proveedor
+- Si tu cuenta de correo electrónico fue hackeada
+- Cambia las contraseñas
+- Configura la autenticación de dos factores
+- Notifica a tus contactos
+- Si no puedes recuperar tu cuenta
+<div @click="$slidev.nav.next" class="mt-12 py-5" hover:bg="white op-10">
+  QUE HACER SI TE H<carbon:arrow-right />
+</div>
+
+<!-- Inline style -->
+<style>
+.footnotes-sep {
+  @apply mt-5 opacity-10;
+}
+.footnotes {
+  @apply text-sm opacity-75;
+}
+.footnote-backref {
+  display: none;
+}
+</style>
+
+<!--
+Notes can also sync with clicks
+
+[click] This will be highlighted after the first click
+
+[click] Highlighted with `count = ref(0)`
+
+[click:3] Last click (skip two clicks)
+-->
+
+---
+level: 2
+transition: fade-out
+layout: image-cover 
+image: https://www.onoratoinformatica.it/wp-content/uploads/2023/10/cybersecurity-terrorismo.png
+---
+
+# CASO DE LA VIDA REAL 
+
+- **Ataque a Volkswagen (2024)**
+Volkswagen, uno de los principales fabricantes de automóviles del mundo, fue víctima de un ataque cibernético que resultó en el robo de aproximadamente 19,000 documentos del servidor de la compañía.
+- **Ataques a Dropbox, LinkedIn, Twitter y Otros (2024)**
+Investigadores de seguridad descubrieron una base de datos con al menos 26 mil millones de registros de datos filtrados, que incluía información de usuarios de plataformas como Twitter, Dropbox, LinkedIn, entre otras. Este archivo, de 12 terabytes, ha sido la mayor fuga de datos encontrada hasta la fecha y contiene datos compilados de miles de brechas anteriores, incluyendo nombres de usuario y combinaciones de contraseñas.
+
